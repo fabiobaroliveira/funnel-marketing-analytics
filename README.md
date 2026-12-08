@@ -34,7 +34,21 @@ Python (pandas, numpy, matplotlib, seaborn), Jupyter.
   os canais (pagos e orgânico). Isso aponta para uma causa externa comum.
 - Display foi o canal mais impactado, com CPL chegando a R$ 184.
 
-Detalhes completos, gráficos e recomendações no relatório em `docs/`.
+## Gráficos
+
+**O investimento subiu em maio e o custo por lead deu um salto**
+
+![Investimento em mídia e custo por lead por mês](docs/graficos/investimento_e_cpl.png)
+
+**Display é o canal com maior custo por lead** (CRM/Email aparece zerado por não ter custo de mídia)
+
+![Custo por lead por canal](docs/graficos/cpl_por_canal.png)
+
+**A queda de CTR acontece em 1º de maio, em todos os canais**
+
+![CTR diário por canal](docs/graficos/ctr_diario_por_canal.png)
+
+Relatório completo e recomendações em `docs/`.
 
 ---
 *Dados sintéticos, gerados para fins de portfólio. Não representam uma empresa real.*
